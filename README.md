@@ -2,8 +2,6 @@
 
 Comparação entre **árvores de decisão (CART)** e **redes neurais (MLP)** para estimar a probabilidade de sobrevivência (`sobr`, de 0 a 1) de vítimas de acidentes, a partir de sinais vitais e lesões. Projeto desenvolvido para a disciplina de Sistemas Inteligentes (UTFPR).
 
-> ⚠️ Os dados são sintéticos. Este projeto tem fins acadêmicos e **não deve ser usado em decisões clínicas**.
-
 ## Dados
 
 Cada vítima é descrita por 10 atributos:
